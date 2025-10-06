@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="موقع صدقة جارية لأبي صالح الفهري رحمه الله يحتوي على القرآن، الأحاديث، الأدعية، والخواطر.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>صدقة جارية لأبي صالح الفهري</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background: linear-gradient(to bottom, #0b1d2f, #1b2a44);
+      color: #f0f0f0;
+      overflow-x: hidden;
+      line-height: 1.8;
+    }
+
+    /* نجوم خلفية */
+    body::before {
+      content: "";
+      position: fixed;
+      top:0; left:0;
+      width:100%; height:100%;
+      background: url('https://www.transparenttextures.com/patterns/stardust.png');
+      opacity: 0.3;
+      z-index: -1;
+      animation: stars 80s linear infinite;
+    }
+
+    @keyframes stars {
+      from { background-position: 0 0; }
+      to { background-position: 10000px 10000px; }
+    }
+
+    header {
+      padding: 40px 10px 20px 10px;
+      text-align: center;
+      border-bottom: 2px solid #f2c94c;
+      position: relative;
+    }
+
+    /* الملصق الدائري "أبي الغالي" */
+    .badge {
+      width:160px;
+      height:160px;
+      border-radius:50%;
+      background: radial-gradient(circle, #f9e29b, #f2c94c);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:1.3em;
+      font-weight:bold;
+      color:#1b2a44;
+      text-align:center;
+      box-shadow: 0 0 30px rgba(242,201,76,0.7);
+      margin:0 auto 15px auto;
+      position: relative;
+      animation: fadeIn 2s ease;
+    }
+
+    /* نجوم صغيرة حول الملصق */
+    .star {
+      position: absolute;
+      width:8px;
+      height:8px;
+      background:#f2c94c;
+      border-radius:50%;
+      animation: starMove 6s linear infinite alternate;
+      opacity:0.8;
+    }
+
+    @keyframes starMove {
+      0% { transform: translate(0,0); }
+      100% { transform: translate(var(--x), var(--y)); }
+    }
+
+    header h1 {
+      font-size: 2.2em;
+      color: #f2c94c;
+      text-shadow: 0 0 15px #f9e29b;
+      animation: fadeIn 2.5s ease;
+      margin-bottom:20px;
+    }
+
+    nav {
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:10px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 25px;
+      transition: 0.3s;
+      border: 1px solid transparent;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      background: #f2c94c;
+      color: #1b2a44;
+      transform: scale(1.05);
+      border: 1px solid #d4b24b;
+    }
+
+    main {
+      padding: 50px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    section {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 20px;
+      max-width: 800px;
+      width: 100%;
+      padding: 35px;
+      margin-bottom: 25px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.5);
+      backdrop-filter: blur(6px);
+      animation: slideUp 1.2s ease;
+    }
+
+    section h2 {
+      color: #f2c94c;
+      text-align: center;
+      margin-bottom: 18px;
+      font-size: 1.7em;
+      text-shadow: 0 0 10px #f9e29b;
+    }
+
+    section p { text-align:center; font-size:1.1em; }
+
+    footer {
+      background: rgba(0,0,0,0.65);
+      padding: 18px;
+      text-align: center;
+      font-size: 0.95em;
+      border-top: 2px solid #f2c94c;
+      color: #ccc;
+    }
+
+    @keyframes fadeIn { from {opacity:0; transform:scale(0.95);} to{opacity:1; transform:scale(1);} }
+    @keyframes slideUp { from{opacity:0; transform:translateY(40px);} to{opacity:1; transform:translateY(0);} }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="badge">
+      أبي الغالي
+      <!-- نجوم صغيرة -->
+      <div class="star" style="--x:40px; --y:-30px;"></div>
+      <div class="star" style="--x:-35px; --y:25px;"></div>
+      <div class="star" style="--x:25px; --y:40px;"></div>
+      <div class="star" style="--x:-40px; --y:-25px;"></div>
+    </div>
+
+    <h1>صدقة جارية لأبي صالح الفهري</h1>
+
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="quran.html">آيات وأحاديث</a>
+      <a href="duaa.html">أدعية</a>
+      <a href="reminder.html">تذكير بالعبادة</a>
+      <a href="stories.html">قصص الأنبياء</a>
+      <a href="adhkar.html">أذكار الصباح والمساء</a>
+      <a href="thoughts.html">خواطر روحية</a>
+      <a href="videos.html">🎥 فيديوهات</a>
+      <a href="names.html">🕋 أسماء الله الحسنى</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>مرحبًا بك في الموقع</h2>
+      <p>
+        هذا الموقع <strong>صدقة جارية لأبي صالح الفهري</strong>، نسأل الله أن يتقبله برحمته،  
+        وأن يجعل كل حرف فيه نورًا في قبره ورفعةً له في الجنة 🤍.<br>
+        اللهم اجعل علمه وعمله صدقةً جارية إلى يوم القيامة.
+      </p>
+    </section>
+
+    <section>
+      <h2>✨ محتوى الموقع</h2>
+      <p>
+        📖 آيات وأحاديث تبعث الطمأنينة.<br>
+        🤲 أدعية وأذكار تقرّبنا من الله.<br>
+        ⏳ تذكيرات بالعبادة والطاعة.<br>
+        📜 قصص الأنبياء والعبر منها.<br>
+        💭 خواطر روحية تلامس القلب.<br>
+        🎥 مقاطع نافعة ومؤثرة.<br>
+        🕋 شرح مبسط لأسماء الله الحسنى.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>جميع الحقوق محفوظة © 2025 | صدقة جارية لأبي صالح الفهري رحمه الله 🤍</p>
+  </footer>
+</body>
+</html>
