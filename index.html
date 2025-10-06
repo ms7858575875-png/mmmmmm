@@ -76,12 +76,31 @@
       100% { transform: translate(var(--x), var(--y)); }
     }
 
-    header h1 {
-      font-size: 2.2em;
+    /* عنوان الموقع مع قلوب بيضاء */
+    .title {
+      position: relative;
+      display: inline-block;
       color: #f2c94c;
+      font-size: 2.2em;
       text-shadow: 0 0 15px #f9e29b;
-      animation: fadeIn 2.5s ease;
-      margin-bottom:20px;
+      margin-bottom: 20px;
+    }
+
+    .white-heart {
+      position: relative;
+      display: inline-block;
+      font-size: 1.2em;
+      margin-left: 5px;
+      animation: floatWhiteHeart 3s ease-in-out infinite;
+    }
+
+    .white-heart:nth-child(2) { animation-delay: 0.5s; }
+    .white-heart:nth-child(3) { animation-delay: 1s; }
+
+    @keyframes floatWhiteHeart {
+      0% { transform: translateY(0) scale(1); opacity:1; }
+      50% { transform: translateY(-10px) scale(1.1); opacity:0.8; }
+      100% { transform: translateY(0) scale(1); opacity:1; }
     }
 
     nav {
@@ -147,8 +166,42 @@
       color: #ccc;
     }
 
+    /* الحركات */
     @keyframes fadeIn { from {opacity:0; transform:scale(0.95);} to{opacity:1; transform:scale(1);} }
     @keyframes slideUp { from{opacity:0; transform:translateY(40px);} to{opacity:1; transform:translateY(0);} }
+
+    /* قلوب متطايرة للأعلى */
+    .hearts-container {
+      position: absolute;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      pointer-events: none;
+      overflow: visible;
+      width: 0;
+      height: 0;
+    }
+
+    .heart {
+      position: absolute;
+      bottom: 0;
+      font-size: 1.3em;
+      animation: flyUp 4s linear infinite;
+      opacity: 0;
+    }
+
+    .heart:nth-child(1) { left: -30px; animation-delay: 0s; }
+    .heart:nth-child(2) { left: 20px; animation-delay: 0.7s; }
+    .heart:nth-child(3) { left: -10px; animation-delay: 1.4s; }
+    .heart:nth-child(4) { left: 25px; animation-delay: 2.1s; }
+    .heart:nth-child(5) { left: -25px; animation-delay: 2.8s; }
+
+    @keyframes flyUp {
+      0% { transform: translateY(0) scale(1); opacity:1; }
+      50% { transform: translateY(-50px) scale(1.2); opacity:0.8; }
+      100% { transform: translateY(-150px) scale(0.8); opacity:0; }
+    }
+
   </style>
 </head>
 
@@ -156,14 +209,28 @@
   <header>
     <div class="badge">
       أبي الغالي
-      <!-- نجوم صغيرة -->
       <div class="star" style="--x:40px; --y:-30px;"></div>
       <div class="star" style="--x:-35px; --y:25px;"></div>
       <div class="star" style="--x:25px; --y:40px;"></div>
       <div class="star" style="--x:-40px; --y:-25px;"></div>
     </div>
 
-    <h1>صدقة جارية لأبي صالح الفهري</h1>
+    <!-- عنوان مع القلوب البيضاء -->
+    <h1 class="title">
+      صدقة جارية لأبي صالح الفهري
+      <span class="white-heart">🤍</span>
+      <span class="white-heart">🤍</span>
+      <span class="white-heart">🤍</span>
+    </h1>
+
+    <!-- قلوب متطايرة -->
+    <div class="hearts-container">
+      <span class="heart">❤️</span>
+      <span class="heart">❤️</span>
+      <span class="heart">❤️</span>
+      <span class="heart">❤️</span>
+      <span class="heart">❤️</span>
+    </div>
 
     <nav>
       <a href="index.html">الرئيسية</a>
